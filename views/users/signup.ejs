@@ -1,0 +1,49 @@
+<% layout("/layout/boilerplate") %>
+
+<br />
+<h1 class="col-6 offset-3">Welcome To WanderLust</h1>
+<br />
+<div class="row">
+  <div class="col-6 offset-3">
+    <form action="/signup" method="post" novalidate class="needs-validation">
+      <div style="margin-bottom: 1rem">
+        <label for="title" class="form-label">username</label>
+        <input
+          name="username"
+          id="username"
+          type="text"
+          class="form-control"
+          required
+        />
+        <div class="valid-feedback">good</div>
+        <div class="invalid-feedback">username required</div>
+      </div>
+      <div style="margin-bottom: 1rem">
+        <label for="email" class="form-label">email</label>
+        <input
+          name="email"
+          id="email"
+          type="email"
+          class="form-control"
+          required
+        />
+        <div class="valid-feedback">good</div>
+        <div class="invalid-feedback">email required</div>
+      </div>
+      <div style="margin-bottom: 1rem">
+        <label for="password" class="form-label">password</label>
+        <input
+          name="password"
+          id="password"
+          type="password"
+          class="form-control"
+          required
+        />
+        <div class="valid-feedback">good</div>
+        <div class="invalid-feedback">password required</div>
+      </div>
+      <button class="btn btn-dark">Signup</button>
+    </form>
+    <br />
+  </div>
+</div>
